@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Relatório de Produtos</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+
+        <div class="header">
+
+            <img src="/assets/logo.png" class="logo" id="logoPreview">
+
+            <div class="header-text">
+
+                <h1>Relatório de Produtos</h1>
+
+                <p id="dataAtual"></p>
+
+            </div>
+
+        </div>
+
+        <div class="linha"></div>
+
+        <!-- AÇÕES -->
+
+        <div class="actions">
+
+            <label>Selecionar PDF:</label>
+
+            <input type="file" id="fileInput" accept="application/pdf">
+
+            <label>Selecionar Logo:</label>
+
+            <input type="file" id="logoInput" accept="image/*">
+
+            <button onclick="enviarPDF()">
+                Extrair PDF
+            </button>
+
+            <button onclick="window.print()">
+                Gerar PDF
+            </button>
+
+        </div>
+
+        <!-- TABELA -->
+
+        <div id="tabela">
+
+            <div class="msg">
+                Nenhum dado carregado
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
